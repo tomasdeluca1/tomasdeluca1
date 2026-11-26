@@ -51,8 +51,9 @@ Next.js · React · TypeScript · Tailwind · Node · MongoDB · Vercel
 
 Tomo proyectos de empresas que necesitan una web que cierre negocios. Contame qué necesitás y en 24 horas te digo si puedo ayudarte y cómo.
 
-[**huevsite.studio**](https://huevsite.studio) · [hi@huevsite.studio](mailto:hi@huevsite.studio) · [LinkedIn](https://linkedin.com/in/tomas-deluca) · [Mi perfil de builder](https://huevsite.io/tomas)
+[**huevsite.studio**](https://huevsite.studio) · [tomas@huevsite.studio](mailto:tomas@huevsite.studio) · [LinkedIn](https://linkedin.com/in/tomas-deluca) · [Mi perfil de builder](https://huevsite.io/tomas)
 
 <div align="center">
   <sub>Tomás Deluca · HUEVSITE STUDIO</sub>
 </div>
+
